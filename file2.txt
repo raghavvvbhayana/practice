@@ -1,1 +1,2 @@
-this is file 2 for feature/one branch 
+this is file 2 for feature/one branchhhhhh
+checking out the commits
